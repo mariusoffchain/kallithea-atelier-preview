@@ -24,3 +24,13 @@ Le dossier `dalvert/` contient une copie du site dalvert.fr avec la page des tap
 - Tapis et matelas de box : https://mariusoffchain.github.io/kallithea-atelier-preview/dalvert/tapis-caoutchouc/
 
 Ces fichiers sont construits, à ne pas modifier à la main.
+
+## Aperçu du catalogue
+
+Le dossier `catalogue/` contient l'accueil avec la section « Notre catalogue », la fiche Kalli Abris avec sa gamme et ses prix, et le catalogue complet en PDF, avant leur mise en ligne. Les pages portent un bandeau « Aperçu » et ne sont pas référencées.
+
+- Accueil, section du catalogue : https://mariusoffchain.github.io/kallithea-atelier-preview/catalogue/accueil/#catalogue
+- Kalli Abris, gamme et prix : https://mariusoffchain.github.io/kallithea-atelier-preview/catalogue/kalli-abris/#gamme
+- Catalogue PDF : https://mariusoffchain.github.io/kallithea-atelier-preview/catalogue/kallithea-catalogue.pdf
+
+Ces fichiers sont construits, à ne pas modifier à la main.
