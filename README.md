@@ -27,10 +27,13 @@ Ces fichiers sont construits, à ne pas modifier à la main.
 
 ## Aperçu du catalogue
 
-Le dossier `catalogue/` contient l'accueil avec la section « Notre catalogue », la fiche Kalli Abris avec sa gamme et ses prix, et le catalogue complet en PDF, avant leur mise en ligne. Les pages portent un bandeau « Aperçu » et ne sont pas référencées.
+Le dossier `catalogue/` contient l'accueil avec la section « Notre catalogue », les fiches Kalli Abris, Kalli Barns-bois, Kalli Boxes et Kalli Dalles avec leur gamme et leurs prix, et le catalogue complet en PDF, avant leur mise en ligne. Les pages portent un bandeau « Aperçu » et ne sont pas référencées.
 
 - Accueil, section du catalogue : https://mariusoffchain.github.io/kallithea-atelier-preview/catalogue/accueil/#catalogue
 - Kalli Abris, gamme et prix : https://mariusoffchain.github.io/kallithea-atelier-preview/catalogue/kalli-abris/#gamme
+- Kalli Barns-bois, gamme et prix : https://mariusoffchain.github.io/kallithea-atelier-preview/catalogue/kalli-barns-bois/#gamme
+- Kalli Boxes, gamme et prix : https://mariusoffchain.github.io/kallithea-atelier-preview/catalogue/kalli-boxes/#gamme
+- Kalli Dalles, gamme et prix : https://mariusoffchain.github.io/kallithea-atelier-preview/catalogue/kalli-dalles/#gamme
 - Catalogue PDF : https://mariusoffchain.github.io/kallithea-atelier-preview/catalogue/kallithea-catalogue.pdf
 
 Ces fichiers sont construits, à ne pas modifier à la main.
