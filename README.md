@@ -37,3 +37,13 @@ Le dossier `catalogue/` contient l'accueil avec la section « Notre catalogue »
 - Catalogue PDF : https://mariusoffchain.github.io/kallithea-atelier-preview/catalogue/kallithea-catalogue.pdf
 
 Ces fichiers sont construits, à ne pas modifier à la main.
+
+## Aperçu du catalogue en 3D
+
+Le dossier `catalogue-3d/` montre la même gamme en mosaïque de cartes, chacune avec sa maquette 3D (bouton « Voir en 3D », 1 modèle par dimension) et « Créer votre maquette » vers l'atelier. Version de travail, sur une branche à part du catalogue. L'atelier de cet aperçu n'envoie aucune demande de devis.
+
+- Kalli Abris : https://mariusoffchain.github.io/kallithea-atelier-preview/catalogue-3d/kalli-abris/#gamme
+- Kalli Boxes : https://mariusoffchain.github.io/kallithea-atelier-preview/catalogue-3d/kalli-boxes/#gamme
+- Kalli Barns-bois : https://mariusoffchain.github.io/kallithea-atelier-preview/catalogue-3d/kalli-barns-bois/#gamme
+- Kalli Dalles : https://mariusoffchain.github.io/kallithea-atelier-preview/catalogue-3d/kalli-dalles/#gamme
+- Atelier : https://mariusoffchain.github.io/kallithea-atelier-preview/catalogue-3d/atelier/
